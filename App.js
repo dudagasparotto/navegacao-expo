@@ -6,6 +6,7 @@ import Constants from 'expo-constants';
 import { NavigationContainer } from '@react-navigation/native'; 
 
 import StackExemplos from './src/navegacao/stackExemplos';
+import StackAtividades from './src/navegacao/stackAtividades';
 
 import Exemplo01 from './src/exemplos/ex01';
 import Exemplo02 from './src/exemplos/ex02'; 
